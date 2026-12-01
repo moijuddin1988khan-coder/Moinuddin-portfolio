@@ -1,1405 +1,857 @@
-<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Moinuddin Khan | Professional Excel Data Analyst &amp; Freelancer</title>
-<style>
-    @layer base {
-      html, body {
-        margin: 0;
-        padding: 0;
-      }
-      body {
-        overscroll-behavior: none;
-      }
-    }
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #080d1a;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #1e293b;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #3b82f6;
-    }
-  </style>
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Moinuddin Khan - Professional Excel Data Analyst &amp; Freelancer</title>
+<!-- Google Font: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Google Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Plugins -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script>
+<!-- Tailwind Configuration -->
+<script data-purpose="tailwind-config">
     tailwind.config = {
-      darkMode: "class",
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
           colors: {
             brand: {
-              bg: '#080d1a',
-              darker: '#050811',
+              dark: '#080d1a',
               card: '#111b36',
               cardHover: '#162347',
               border: 'rgba(255, 255, 255, 0.08)',
-              borderFocus: 'rgba(59, 130, 246, 0.4)',
-              accent: '#3b82f6',
-              accentLight: '#60a5fa',
-              accentGlow: 'rgba(59, 130, 246, 0.15)',
-              textPrimary: '#f8fafc',
-              textSecondary: '#94a3b8',
-              textMuted: '#64748b'
+              blue: '#3b82f6',
+              blueLight: '#60a5fa',
+              accent: '#2563eb',
+              whatsapp: '#25D366',
+              whatsappHover: '#20bd5a',
             }
           },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          boxShadow: {
+            'glow-blue': '0 0 25px -5px rgba(59, 130, 246, 0.3)',
+            'glow-green': '0 0 25px -5px rgba(37, 211, 102, 0.3)',
           }
         }
       }
     }
   </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Custom Styles for Mobile Layout and Micro-interactions -->
+<style data-purpose="custom-styling">
+    body {
+      background-color: #080d1a;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+    
+    /* Smooth horizontal scroll hiding scrollbars */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .glass-nav {
+      background: rgba(8, 13, 26, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-card {
+      background-color: #111b36;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1;
+    }
+  </style>
 </head>
-<body class="bg-[#080d1a] font-sans text-brand-textPrimary antialiased selection:bg-brand-accent selection:text-white">
-<!-- Header / Navigation Bar -->
-<header class="fixed top-0 w-full z-50 bg-[#080d1a]/85 backdrop-blur-md border-b border-brand-border">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-<a class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-accent rounded-lg p-1" href="#home">
-<div class="w-10 h-10 rounded-xl bg-brand-accent/15 border border-brand-accent/30 flex items-center justify-center text-brand-accent group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">table_view</span>
+<body class="bg-brand-dark text-slate-200 antialiased pb-24 selection:bg-brand-blue selection:text-white">
+<!-- BEGIN: MobileHeader -->
+<header class="sticky top-0 z-40 w-full glass-nav px-4 py-3" data-purpose="sticky-mobile-header">
+<div class="max-w-md mx-auto flex items-center justify-between">
+<!-- Brand & Profile Identity -->
+<a class="flex items-center gap-2.5 group" href="#home">
+<div class="relative">
+<img alt="Moinuddin Khan Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-brand-blue/80 shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-brand-dark rounded-full"></span>
 </div>
 <div class="flex flex-col">
-<span class="font-bold text-lg text-brand-textPrimary tracking-tight group-hover:text-brand-accentLight transition-colors">Moinuddin Khan</span>
-<span class="text-xs text-brand-accent font-medium tracking-wide uppercase">Excel Data Analyst</span>
+<span class="text-sm font-bold text-white tracking-tight flex items-center gap-1">
+            Moinuddin Khan
+            <span class="material-symbols-outlined text-[15px] text-brand-blueLight">verified</span>
+</span>
+<span class="text-[10px] text-slate-400 font-medium tracking-wide uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[11px] text-emerald-400">table_view</span>
+            Excel Data Analyst
+          </span>
 </div>
 </a>
-<!-- Desktop Nav -->
-<nav class="hidden md:flex items-center gap-1 lg:gap-2">
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#home">Home</a>
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#services">Services</a>
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#projects">Projects</a>
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#skills">Skills</a>
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#about">About</a>
-<a class="px-3.5 py-2 rounded-lg text-sm font-medium text-brand-textSecondary hover:text-white hover:bg-white/5 transition-colors" href="#contact">Contact</a>
-</nav>
-<!-- Action & Profile Pill -->
-<div class="flex items-center gap-3">
-<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition-all shadow-[0_0_20px_rgba(59,130,246,0.35)] focus:ring-2 focus:ring-blue-400 focus:outline-none" href="#contact">
+<!-- Quick Action Buttons -->
+<div class="flex items-center gap-2">
+<a aria-label="Direct WhatsApp Contact" class="flex items-center gap-1 bg-brand-whatsapp/15 text-brand-whatsapp border border-brand-whatsapp/30 px-2.5 py-1.5 rounded-full text-xs font-semibold hover:bg-brand-whatsapp hover:text-white transition-all active:scale-95" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[15px]">chat</span>
+<span>Chat</span>
+</a>
+<a class="bg-brand-blue hover:bg-brand-accent text-white px-3 py-1.5 rounded-full text-xs font-medium transition-all active:scale-95 shadow-sm" href="#contact">
           Hire Me
-        </a><a href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#25D366] hover:bg-[#20bd5a] text-white font-medium text-sm transition-all shadow-[0_0_15px_rgba(37,211,102,0.35)] focus:ring-2 focus:ring-emerald-400 focus:outline-none"><svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.062-1.11-.072-.258-.083-.591-.197-1.018-.382-1.815-.785-3.003-2.617-3.094-2.738-.09-.12-0.741-.987-.741-1.884 0-.897.47-1.338.637-1.519.167-.181.365-.226.486-.226.12 0 .241.002.348.006.113.005.263-.043.411.314.152.366.52 1.267.565 1.358.045.091.076.197.015.318-.06.12-.09.197-.18.303-.09.106-.19.237-.272.318-.09.091-.184.19-.079.371.106.182.471.777 1.01 1.258.694.619 1.28.811 1.462.902.181.09.288.075.394-.045.105-.12.455-.53.576-.711.121-.182.241-.151.405-.091.164.061 1.042.491 1.22.581.18.09.3.136.345.212.045.076.045.437-.099.842zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.982-1.306A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.167c-1.63 0-3.14-.492-4.409-1.335l-.316-.21-2.96.776.79-2.883-.231-.368A8.13 8.13 0 013.833 12c0-4.503 3.664-8.167 8.167-8.167 4.503 0 8.167 3.664 8.167 8.167 0 4.503-3.664 8.167-8.167 8.167z"></path></svg><span>WhatsApp</span></a>
-<a class="relative block rounded-full focus:outline-none focus:ring-2 focus:ring-brand-accent" href="#about" title="Moinuddin Khan">
-<img alt="Moinuddin Khan - Professional Portrait" class="w-9 h-9 rounded-full object-cover border border-blue-500/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7">
-<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-[#080d1a]"></span>
-</a>
+        </a>
 </div>
 </div>
+<!-- Mobile Scrollable Navigation Bar -->
+<nav class="max-w-md mx-auto mt-2.5 pt-2 border-t border-white/5 flex gap-2 overflow-x-auto no-scrollbar py-0.5 text-xs">
+<a class="px-2.5 py-1 rounded-md bg-white/5 text-slate-200 whitespace-nowrap font-medium hover:bg-brand-blue/20" href="#home">Home</a>
+<a class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white hover:bg-white/5 whitespace-nowrap" href="#services">Services</a>
+<a class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white hover:bg-white/5 whitespace-nowrap" href="#projects">Projects</a>
+<a class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white hover:bg-white/5 whitespace-nowrap" href="#skills">Skills</a>
+<a class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white hover:bg-white/5 whitespace-nowrap" href="#about">About</a>
+<a class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white hover:bg-white/5 whitespace-nowrap" href="#contact">Contact</a>
+</nav>
 </header>
-<main class="pt-20">
-<!-- HERO SECTION -->
-<section class="relative overflow-hidden py-16 md:py-24 border-b border-brand-border" id="home">
-<!-- Ambient Glows -->
-<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
-<div class="absolute top-10 right-10 w-72 h-72 bg-blue-400/5 rounded-full blur-[100px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<!-- Hero Text -->
-<div class="lg:col-span-7 flex flex-col items-start text-left">
-<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/25 text-brand-textPrimary text-xs font-semibold tracking-wide uppercase shadow-sm mb-6">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-<span>Available for Freelance Projects</span>
+<!-- END: MobileHeader -->
+<main class="px-4 max-w-md mx-auto space-y-12 mt-4" id="home">
+<!-- BEGIN: HeroSection -->
+<section class="space-y-6 pt-2" data-purpose="mobile-hero">
+<!-- Freelance Availability Pill -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-card border border-brand-border shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+</span>
+<span class="text-[11px] font-semibold tracking-wider text-slate-300 uppercase">Available For Freelance Projects</span>
 </div>
-<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15] mb-6">
-              Turning Raw Data Into <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-200">Powerful Business Insights</span>
+<!-- Main Headline & Narrative -->
+<div class="space-y-3">
+<h1 class="text-3xl font-extrabold tracking-tight text-white leading-[1.2]">
+          Turning Raw Data Into <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-300">Powerful Business Insights</span>
 </h1>
-<p class="text-lg text-brand-textSecondary max-w-2xl mb-8 leading-relaxed font-normal">
-              I help businesses, executives, and e-commerce sellers transform messy, unstructured spreadsheets into clean, dynamic datasets and interactive Excel dashboards that drive smarter decision-making.
-            </p>
-<!-- Buttons -->
-<div class="flex flex-wrap items-center gap-4 mb-10 w-full sm:w-auto">
-<a class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-[0_0_25px_rgba(59,130,246,0.35)] flex items-center justify-center gap-2" href="#projects">
+<p class="text-sm text-slate-400 leading-relaxed">
+          I help businesses, executives, and e-commerce sellers transform messy, unstructured spreadsheets into clean, dynamic datasets and interactive Excel dashboards that drive smarter decision-making.
+        </p>
+</div>
+<!-- Mobile Call-to-Actions -->
+<div class="flex flex-col gap-2.5" data-purpose="hero-cta-buttons">
+<a class="w-full flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-accent text-white py-3 rounded-xl font-semibold text-sm shadow-glow-blue transition-all active:scale-[0.98]" href="#projects">
 <span>View My Projects</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-base">arrow_downward</span>
 </a>
-<a class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-[#111b36] hover:bg-[#162347] text-white border border-brand-border hover:border-blue-500/40 font-semibold text-sm transition-all flex items-center justify-center gap-2" href="#contact">
-<span>Get in Touch</span>
+<a class="w-full flex items-center justify-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappHover text-white py-3 rounded-xl font-semibold text-sm shadow-glow-green transition-all active:scale-[0.98]" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Chat on WhatsApp (+91 8076907398)</span>
+</a>
+<a class="w-full flex items-center justify-center gap-2 bg-brand-card hover:bg-brand-cardHover border border-brand-border text-slate-300 py-2.5 rounded-xl font-medium text-sm transition-all active:scale-[0.98]" href="#contact">
 <span class="material-symbols-outlined text-base">mail</span>
-</a><a href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-medium text-white bg-[#25D366] hover:bg-[#20bd5a] transition-all duration-200 shadow-[0_0_20px_rgba(37,211,102,0.35)]">
-  <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
-  <span>Chat on WhatsApp</span>
+<span>Get in Touch</span>
 </a>
 </div>
-<!-- Tags -->
-<div class="w-full pt-4 border-t border-brand-border/60">
-<p class="text-xs text-brand-textMuted uppercase font-semibold tracking-wider mb-3">Core Expertise</p>
-<div class="flex flex-wrap gap-2">
-<span class="px-3 py-1 rounded-md bg-[#111b36] border border-brand-border text-blue-300 text-xs font-medium">Microsoft Excel</span>
-<span class="px-3 py-1 rounded-md bg-[#111b36] border border-brand-border text-blue-300 text-xs font-medium">Data Cleaning &amp; Hygiene</span>
-<span class="px-3 py-1 rounded-md bg-[#111b36] border border-brand-border text-blue-300 text-xs font-medium">Formulas &amp; Functions</span>
-<span class="px-3 py-1 rounded-md bg-[#111b36] border border-brand-border text-blue-300 text-xs font-medium">Interactive Dashboards</span>
-<span class="px-3 py-1 rounded-md bg-[#111b36] border border-brand-border text-blue-300 text-xs font-medium">Pivot Reports</span>
-</div>
-</div>
-</div>
-<!-- Hero Graphic Card with Real Photo -->
-<div class="lg:col-span-5 relative flex justify-center">
-<div class="relative w-full max-w-md">
-<div class="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-blue-600/30 to-blue-400/20 blur-xl"></div>
-<div class="relative rounded-2xl bg-[#111b36] border border-brand-border p-6 shadow-2xl backdrop-blur-sm">
-<!-- User Profile Header in Hero -->
-<div class="flex items-center justify-between mb-5">
-<div class="flex items-center gap-3.5">
-<img alt="Moinuddin Khan" class="w-14 h-14 rounded-full object-cover border-2 border-blue-500 shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7">
+<!-- Hero Dashboard Simulation Widget Card -->
+<div class="glass-card rounded-2xl p-4 shadow-xl relative overflow-hidden" data-purpose="hero-dashboard-widget">
+<!-- Header Info -->
+<div class="flex items-center justify-between pb-3 border-b border-white/5">
+<div class="flex items-center gap-3">
+<img alt="Moinuddin Khan portrait" class="w-11 h-11 rounded-full object-cover ring-2 ring-brand-blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7"/>
 <div>
-<h3 class="text-lg font-bold text-white">Moinuddin Khan</h3>
-<p class="text-xs text-brand-textSecondary">Excel Analyst &amp; Freelancer</p>
+<h2 class="text-sm font-bold text-white">Moinuddin Khan</h2>
+<p class="text-xs text-slate-400">Excel Specialist / Freelancer</p>
 </div>
 </div>
-<span class="material-symbols-outlined text-blue-400 text-2xl">monitoring</span>
+<span class="p-2 rounded-lg bg-brand-blue/10 text-brand-blueLight">
+<span class="material-symbols-outlined text-xl">analytics</span>
+</span>
 </div>
-<!-- Simulation Widget -->
-<div class="bg-[#080d1a] border border-brand-border rounded-xl p-4 mb-4">
-<div class="flex justify-between items-center mb-2">
-<span class="text-xs text-brand-textSecondary font-medium">Delivered Sales Tracking</span>
-<span class="text-xs font-semibold text-emerald-400 flex items-center gap-1">
-<span class="material-symbols-outlined text-sm">trending_up</span> +34.2% MoM
-                    </span>
+<!-- Simulation Metric Bars -->
+<div class="mt-4 space-y-3 bg-[#0a1124] p-3 rounded-xl border border-white/5">
+<div class="flex justify-between items-center text-xs">
+<span class="text-slate-400">Sales Increase / Tracking</span>
+<span class="text-emerald-400 font-bold flex items-center text-[11px] gap-0.5">
+<span class="material-symbols-outlined text-xs">trending_up</span> +34.2% MoM
+            </span>
 </div>
-<div class="w-full bg-[#111b36] h-2.5 rounded-full overflow-hidden">
-<div class="bg-gradient-to-r from-blue-600 to-blue-400 h-full rounded-full w-4/5"></div>
+<div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-blue-500 to-emerald-400 h-full rounded-full w-[82%]"></div>
 </div>
-<div class="mt-2 flex justify-between text-[11px] text-brand-textMuted">
-<span>Target Fulfillment</span>
-<span class="text-brand-textSecondary">525 Orders Logged</span>
-</div>
-</div>
-<!-- Metric Grid -->
-<div class="grid grid-cols-2 gap-3 mb-2">
-<div class="bg-[#080d1a] border border-brand-border rounded-xl p-3.5">
-<span class="text-xs text-brand-textMuted block mb-1">Spreadsheet Accuracy</span>
-<span class="text-xl font-bold text-white">100%</span>
-</div>
-<div class="bg-[#080d1a] border border-brand-border rounded-xl p-3.5">
-<span class="text-xs text-brand-textMuted block mb-1">Turnaround Time</span>
-<span class="text-xl font-bold text-blue-300">Fast &amp; Reliable</span>
+<div class="flex justify-between text-[11px] text-slate-400 pt-1">
+<span>Target: Fulfilled</span>
+<span class="font-semibold text-slate-300">525 Orders Logged</span>
 </div>
 </div>
-<!-- Client Badge -->
-<div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center gap-2.5 text-xs text-brand-textSecondary">
-<span class="material-symbols-outlined text-emerald-400 text-lg">verified</span>
+<!-- Key Accuracy & Speed Stats -->
+<div class="grid grid-cols-2 gap-2.5 mt-3">
+<div class="bg-[#0c142b] p-3 rounded-xl border border-white/5">
+<span class="text-[10px] uppercase font-semibold tracking-wider text-slate-400 block mb-0.5">Spreadsheet Accuracy</span>
+<span class="text-xl font-black text-white">100%</span>
+</div>
+<div class="bg-[#0c142b] p-3 rounded-xl border border-white/5">
+<span class="text-[10px] uppercase font-semibold tracking-wider text-slate-400 block mb-0.5">Turnaround Time</span>
+<span class="text-sm font-bold text-emerald-400">Fast &amp; Reliable</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-1.5 text-[11px] text-slate-400">
+<span class="material-symbols-outlined text-[13px] text-brand-blueLight">verified_user</span>
 <span>Meticulous Formula Validation &amp; Error Auditing</span>
 </div>
 </div>
-</div>
-</div>
-</div>
-<!-- Trust & Value Strip -->
-<div class="mt-16 pt-10 border-t border-brand-border grid grid-cols-1 md:grid-cols-3 gap-6">
-<div class="flex items-start gap-4 p-4 rounded-xl bg-[#111b36]/60 border border-brand-border">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-2xl">verified_user</span>
+<!-- 3 Key Value Props Stacked -->
+<div class="grid grid-cols-1 gap-2.5 pt-1" data-purpose="value-props">
+<div class="glass-card p-3 rounded-xl flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-blue-500/10 flex items-center justify-center text-brand-blue shrink-0">
+<span class="material-symbols-outlined text-lg">verified</span>
 </div>
 <div>
-<h4 class="text-base font-semibold text-white mb-1">100% Accuracy</h4>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Meticulous data sanitization, formula verification, and zero tolerance for calculation bugs.</p>
+<h3 class="text-xs font-bold text-white">100% Accuracy</h3>
+<p class="text-[11px] text-slate-400 leading-snug">Meticulous data reconciliation, zero toleration for formula or data bugs.</p>
 </div>
 </div>
-<div class="flex items-start gap-4 p-4 rounded-xl bg-[#111b36]/60 border border-brand-border">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-2xl">space_dashboard</span>
-</div>
-<div>
-<h4 class="text-base font-semibold text-white mb-1">Custom Dashboards</h4>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Tailored spreadsheet interfaces designed with interactive slicers, KPI scorecards, and clean visuals.</p>
-</div>
-</div>
-<div class="flex items-start gap-4 p-4 rounded-xl bg-[#111b36]/60 border border-brand-border">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-2xl">bolt</span>
+<div class="glass-card p-3 rounded-xl flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400 shrink-0">
+<span class="material-symbols-outlined text-lg">dashboard_customize</span>
 </div>
 <div>
-<h4 class="text-base font-semibold text-white mb-1">Fast Turnaround</h4>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Prompt communication and delivery on urgent deadline projects without compromising analytical depth.</p>
+<h3 class="text-xs font-bold text-white">Custom Dashboards</h3>
+<p class="text-[11px] text-slate-400 leading-snug">Tailored spreadsheet interfaces built with dynamic slicers and charts.</p>
 </div>
+</div>
+<div class="glass-card p-3 rounded-xl flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 shrink-0">
+<span class="material-symbols-outlined text-lg">bolt</span>
+</div>
+<div>
+<h3 class="text-xs font-bold text-white">Fast Turnaround</h3>
+<p class="text-[11px] text-slate-400 leading-snug">Prompt communication and delivery on urgent deadline projects.</p>
 </div>
 </div>
 </div>
 </section>
-<!-- SERVICES SECTION -->
-<section class="py-20 border-b border-brand-border relative" id="services">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-14">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/30 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-3">
-<span class="material-symbols-outlined text-sm">room_service</span>
+<!-- END: HeroSection -->
+<!-- BEGIN: ServicesSection -->
+<section class="space-y-4 pt-4" data-purpose="services-offerings" id="services">
+<div class="text-center space-y-1.5">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-brand-blueLight text-[11px] font-semibold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">construction</span>
 <span>Services &amp; Offerings</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            Professional Excel Services
-          </h2>
-<p class="text-base text-brand-textSecondary leading-relaxed">
-            Tailored spreadsheet solutions engineered to automate repetitive manual tasks, sanitize raw numbers, and reveal practical insights.
-          </p>
+<h2 class="text-2xl font-bold text-white tracking-tight">Professional Excel Services</h2>
+<p class="text-xs text-slate-400 max-w-xs mx-auto">
+          Tailored spreadsheet solutions engineered to automate repetitive manual tasks, sanitize raw numbers, and reveal practical insights.
+        </p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Services Cards Stack -->
+<div class="space-y-3 pt-2">
 <!-- Service 1 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">cleaning_services</span>
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-brand-blue/20 text-brand-blue flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">cleaning_services</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Excel Data Cleaning</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Remove duplicate records, eliminate trailing spaces, standardize date formats, and fix corrupt customer entries into structured tables.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Excel Data Cleaning</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Remove duplicate records, eliminate trailing spaces, standardize date formats, and fix corrupt customer entries into structured tables.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
+</article>
 <!-- Service 2 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">table_chart</span>
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">format_shapes</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Excel Data Formatting</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Convert messy unreadable worksheets into professionally designed, branded layout templates with clean typography and aligned data structures.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Excel Data Formatting</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Convert messy unreadable worksheets into professionally designed, branded layout templates with clean typography and aligned data structures.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
+</article>
 <!-- Service 3 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">functions</span>
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">functions</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Excel Formulas and Functions</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Implement dynamic formulas (XLOOKUP, INDEX/MATCH, SUMIFS, nested IF/IFS) and repair broken calculation logic across legacy sheets.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Excel Formulas and Functions</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Implement dynamic formulas (XLOOKUP, INDEX/MATCH, SUMIFS, nested IF/IFS) and repair broken calculation logic across legacy sheets.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
+</article>
 <!-- Service 4 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">pivot_table_chart</span>
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">table_chart</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Pivot Tables and Pivot Charts</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Summarize thousands of transactional rows instantly. Configure custom calculated fields, grouping hierarchies, and interactive slicers.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Pivot Tables and Pivot Charts</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Summarize thousands of transactional rows instantly. Configure custom calculated fields, grouping hierarchies, and interactive slicers.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
+</article>
 <!-- Service 5 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">space_dashboard</span>
+<article class="glass-card p-4 rounded-xl space-y-2 border-brand-blue/40 shadow-glow-blue">
+<div class="w-8 h-8 rounded-lg bg-brand-blue text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">dashboard</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Interactive Excel Dashboard Creation</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Build bespoke, one-screen management control boards with dynamic KPI cards, connected chart views, and automated timeline filters.
-              </p>
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-bold text-white">Interactive Excel Dashboard Creation</h3>
+<span class="text-[10px] bg-brand-blue/20 text-brand-blueLight px-2 py-0.5 rounded font-semibold">Flagship</span>
 </div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<p class="text-xs text-slate-300 leading-relaxed">
+            Build bespoke, one-screen management control boards with dynamic KPI cards, connected chart views, and automated timeline filters.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blueLight hover:text-white pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
+</article>
 <!-- Service 6 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">query_stats</span>
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">query_stats</span>
 </div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Sales and Business Reports</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Design automated weekly, monthly, and quarterly revenue reports, order fulfillment reviews, and SKU-level performance summaries.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Sales and Business Reports</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Design automated weekly, monthly, and quarterly revenue reports, order fulfillment reviews, and SKU-level performance summaries.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
+</article>
+<!-- Service 7 -->
+<article class="glass-card p-4 rounded-xl space-y-2 hover:border-brand-blue/50 transition-colors">
+<div class="w-8 h-8 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">monitoring</span>
 </div>
-<!-- Service 7 (Span on wider screens) -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/50 hover:bg-brand-cardHover transition-all flex flex-col justify-between group shadow-sm md:col-span-2 lg:col-span-1">
-<div>
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
-<span class="material-symbols-outlined text-2xl">bar_chart</span>
-</div>
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Data Analysis and Visualization</h3>
-<p class="text-sm text-brand-textSecondary mb-6 leading-relaxed">
-                Translate complicated numeric tables into clear charts, trend analysis, and actionable executive summaries that communicate clearly.
-              </p>
-</div>
-<a class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition-colors" href="#contact">
+<h3 class="text-sm font-bold text-white">Data Analysis and Visualization</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+            Translate complicated numeric tables into clear charts, trend analysis, and actionable executive summaries that communicate clearly.
+          </p>
+<a class="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-blueLight pt-1" href="#contact">
 <span>Inquire Service</span>
-<span class="material-symbols-outlined text-base">arrow_forward</span>
+<span class="material-symbols-outlined text-xs">arrow_forward</span>
 </a>
-</div>
-</div>
+</article>
 </div>
 </section>
-<!-- PORTFOLIO PROJECTS SECTION (PREMIUM PROJECT GALLERY) -->
-<section class="py-20 border-b border-brand-border relative" id="projects">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-10">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/30 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-3">
-<span class="material-symbols-outlined text-sm">collections_bookmark</span>
+<!-- END: ServicesSection -->
+<!-- BEGIN: ProjectsSection -->
+<section class="space-y-4 pt-4" data-purpose="featured-projects" id="projects">
+<div class="text-center space-y-1.5">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-brand-blueLight text-[11px] font-semibold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">folder_open</span>
 <span>Curated Portfolio Gallery</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            Featured Excel Projects &amp; Dashboards
-          </h2>
-<p class="text-base text-brand-textSecondary leading-relaxed mb-6">
-            Explore authentic spreadsheet models, interactive sales dashboards, automated business reporting systems, and systematic data cleaning architectures. Click any model to preview in high definition.
+<h2 class="text-2xl font-bold text-white tracking-tight">Featured Excel Projects &amp; Dashboards</h2>
+<p class="text-xs text-slate-400 leading-relaxed">
+          Explore authentic spreadsheet models, interactive sales dashboards, and systematic data cleaning architectures.
+        </p>
+</div>
+<!-- Authentic Work Notice -->
+<div class="bg-brand-blue/10 border border-brand-blue/30 rounded-xl p-3 flex items-start gap-2.5 text-xs text-slate-300">
+<span class="material-symbols-outlined text-brand-blueLight text-lg shrink-0 mt-0.5">verified_user</span>
+<div>
+<strong class="text-white block font-semibold">Authentic Work Demonstration</strong>
+<span class="text-[11px] text-slate-400">All cards feature real project models, interactive formulas, and custom analytics built directly in Microsoft Excel.</span>
+</div>
+</div>
+<!-- Scrollable Category Filter Pills -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar py-1" data-purpose="project-filters">
+<button class="px-3 py-1.5 rounded-lg bg-brand-blue text-white text-xs font-medium whitespace-nowrap shadow-sm">All Projects</button>
+<button class="px-3 py-1.5 rounded-lg bg-brand-card hover:bg-white/5 border border-brand-border text-slate-300 text-xs font-medium whitespace-nowrap">Excel Dashboard</button>
+<button class="px-3 py-1.5 rounded-lg bg-brand-card hover:bg-white/5 border border-brand-border text-slate-300 text-xs font-medium whitespace-nowrap">Data Cleaning</button>
+<button class="px-3 py-1.5 rounded-lg bg-brand-card hover:bg-white/5 border border-brand-border text-slate-300 text-xs font-medium whitespace-nowrap">Data Analysis</button>
+</div>
+<!-- Project Cards List -->
+<div class="space-y-4 pt-1">
+<!-- Project 1: Sales Performance Dashboard -->
+<article class="glass-card rounded-xl overflow-hidden border border-brand-border flex flex-col">
+<div class="relative bg-slate-900 border-b border-brand-border">
+<img alt="Sales Performance Dashboard in Excel" class="w-full h-auto object-cover max-h-48" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUEsC9Oy7LKlRGKgntVkdPP1WooGrNBmSol2g-ZJyGi5wrZtMwoxKcjx5XeVM9_RIQ_Jo8-CZ7hPq8sE0IQXjjDhvd6TPBsV9b_w4lxG4wsv6NetbPylurrDLqmbTO7Hfj7xIwS9AMGv6Eosy7XJWkNBKvmPC3mn7I1TKmSnUJ1nirxG32Mvzi_K-HD6pmtM7vqkX4K_dO-_g8UUeeJEN5zNqTxNrTBG6jma2AfBGnnluF-zuBI97R"/>
+<span class="absolute top-2 left-2 bg-[#080d1a]/80 backdrop-blur-md text-[10px] font-semibold text-brand-blueLight px-2 py-0.5 rounded border border-white/10">Excel Dashboard</span>
+</div>
+<div class="p-4 space-y-2.5">
+<h3 class="text-base font-bold text-white">Sales Performance Dashboard</h3>
+<p class="text-xs text-slate-400">
+              Interactive sales velocity tracker displaying daily/weekly revenue curves, month-over-month variances, and run-rate forecasts with dynamic timeline controls.
+            </p>
+<div class="grid grid-cols-2 gap-2 text-[11px] pt-1">
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Problem</span>
+<span class="text-slate-300">Untracked daily variances and manual reporting bottlenecks</span>
+</div>
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Impact</span>
+<span class="text-emerald-400 font-medium">Instant visibility into end-of-month volume</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="w-full text-center py-2 px-3 rounded-lg bg-brand-blue hover:bg-brand-accent text-white text-xs font-semibold" href="#contact">
+                Inquire About Similar Dashboard
+              </a>
+</div>
+</div>
+</article>
+<!-- Project 2: Business Analytics Dashboard -->
+<article class="glass-card rounded-xl overflow-hidden border border-brand-border flex flex-col">
+<div class="relative bg-slate-900 border-b border-brand-border">
+<img alt="Business Analytics Dashboard spreadsheet preview" class="w-full h-auto object-cover max-h-48" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8LniaKSk3rjFarvB9JF7axXXK3jZ3sy3apQQudP3v_VxvBlMUxexekna2AOyrNW957Oe98SXpLyBh-QPfIWm77m3spbVIheG1LJJ0tC51lL8Xx-sfwcy-MhMGfxdL6asfQx6LMhzo5M7sx0QOPbzBNpCHVDw9rpHi0OtIphLGS5vQoow1BGXvFRt8ncXBzMSwewM8U4VFFYMcoFn_mMXD6B78fXPL7XkgJTA-B0rWj2rAoyZeqCdB"/>
+<span class="absolute top-2 left-2 bg-[#080d1a]/80 backdrop-blur-md text-[10px] font-semibold text-brand-blueLight px-2 py-0.5 rounded border border-white/10">Business Analytics</span>
+</div>
+<div class="p-4 space-y-2.5">
+<h3 class="text-base font-bold text-white">Business Analytics Dashboard</h3>
+<p class="text-xs text-slate-400">
+              Revenue breakdown across segmented merchandise lines: Martin, Karma Tech, and Crossworld. Highlights gross margin product categories and volume contribution.
+            </p>
+<div class="grid grid-cols-2 gap-2 text-[11px] pt-1">
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Problem</span>
+<span class="text-slate-300">Difficulty identifying catalog underperformers</span>
+</div>
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Impact</span>
+<span class="text-emerald-400 font-medium">Clear SKU reorientation &amp; inventory focus</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="w-full text-center py-2 px-3 rounded-lg bg-brand-blue hover:bg-brand-accent text-white text-xs font-semibold" href="#contact">
+                Inquire About Similar Dashboard
+              </a>
+</div>
+</div>
+</article>
+<!-- Project 3: Regional Performance Analysis -->
+<article class="glass-card rounded-xl overflow-hidden border border-brand-border flex flex-col">
+<div class="relative bg-slate-900 border-b border-brand-border">
+<img alt="Regional Performance Analysis sheet" class="w-full h-auto object-cover max-h-48" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxjgLlYvStLwjwmyUzHxhOXb2FTjAUrwBih2VCmVVWtBvnIW2AwJSTy0bkfmXMA6TsGXqovX5amem0rT9JLdiwHvlzyeUg7-rBg1kmLeVGCs8AbiVPfrwVsOyPoEuxOrlscvNbcafqmNnUiC9HxbOSjIqW2t5_ejjLpegG2RmQ4FdYdjcNIOiaZ1cvvBYPMHzbUmbKFXqF4iE2A8ICBDZn_WYcetG8kpwR16ZX07T69wYJblzIo8I9"/>
+<span class="absolute top-2 left-2 bg-[#080d1a]/80 backdrop-blur-md text-[10px] font-semibold text-brand-blueLight px-2 py-0.5 rounded border border-white/10">Regional Analysis</span>
+</div>
+<div class="p-4 space-y-2.5">
+<h3 class="text-base font-bold text-white">Regional Performance Analysis</h3>
+<p class="text-xs text-slate-400">
+              Geographic order distribution synthesis tracking top delivering states (Delhi, UP, Maharashtra) and cities with delivered order volumes and totals.
+            </p>
+<div class="grid grid-cols-2 gap-2 text-[11px] pt-1">
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Problem</span>
+<span class="text-slate-300">Scattered address strings preventing geographic insight</span>
+</div>
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Impact</span>
+<span class="text-emerald-400 font-medium">Enabled regional warehouse dispatch optimization</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="w-full text-center py-2 px-3 rounded-lg bg-brand-blue hover:bg-brand-accent text-white text-xs font-semibold" href="#contact">
+                Inquire About Similar Dashboard
+              </a>
+</div>
+</div>
+</article>
+<!-- Project 4: Fulfillment & Returns Tracker -->
+<article class="glass-card rounded-xl overflow-hidden border border-brand-border flex flex-col">
+<div class="relative bg-slate-900 border-b border-brand-border">
+<img alt="Fulfillment &amp; Returns Tracker model" class="w-full h-auto object-cover max-h-48" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrzMBUqiJq57IH8N5ieo_bHd1YK_lZ-YIHaGvcdzsnhhGE3odbZFUgQCDGzqUpRBBtJTLxZGwdKuk4Nh9XCMqqIg8Q9uJge2clzB7CCQyPQxWGCiFd6TAPp7kS1l8vwi2BkmgUGxR9Qgb2_MPpx3SbSzIof_5OixYWYGVezjXEOPDCoEPk_QsDuoZ5rRy2E4B9dkIyCzfyKrJDyPD7GQkHDwIctt2U8S-m5SgTPabbPDrJlGEPQkaV"/>
+<span class="absolute top-2 left-2 bg-[#080d1a]/80 backdrop-blur-md text-[10px] font-semibold text-brand-blueLight px-2 py-0.5 rounded border border-white/10">Operations &amp; Logistics</span>
+</div>
+<div class="p-4 space-y-2.5">
+<h3 class="text-base font-bold text-white">Fulfillment &amp; Returns Tracker</h3>
+<p class="text-xs text-slate-400">
+              Logistical fulfillment auditing analyzing 525 delivered packages versus 23 customer returns to uncover reverse logistics bottlenecks.
+            </p>
+<div class="grid grid-cols-2 gap-2 text-[11px] pt-1">
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Problem</span>
+<span class="text-slate-300">Unmonitored courier return rates bloating logistics expenses</span>
+</div>
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Impact</span>
+<span class="text-emerald-400 font-medium">Pinpointed problematic courier hubs</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="w-full text-center py-2 px-3 rounded-lg bg-brand-blue hover:bg-brand-accent text-white text-xs font-semibold" href="#contact">
+                Inquire About Similar Dashboard
+              </a>
+</div>
+</div>
+</article>
+<!-- Project 5: Inventory Management Dashboard (SKU Simulation) -->
+<article class="glass-card rounded-xl p-4 border border-brand-border space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-blue">inventory_2</span>
+<h3 class="text-base font-bold text-white">Inventory Management Dashboard</h3>
+</div>
+<span class="text-[10px] font-semibold bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded">Demo Showcase</span>
+</div>
+<p class="text-xs text-slate-400">
+            Dynamic warehouse stock monitoring model featuring automated reorder threshold triggers, lead-time variance buffers, and SKU turnover velocity.
           </p>
-<!-- Honest Showcase Disclaimer Banner -->
-<div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#111b36] border border-blue-500/30 text-brand-textSecondary text-xs sm:text-sm text-left shadow-inner">
-<span class="material-symbols-outlined text-blue-400 text-lg shrink-0">verified</span>
-<span><strong>Authentic Work Demonstration:</strong> All cards feature real project datasets, interactive formulas, and custom analytics built directly in Microsoft Excel.</span>
+<!-- Stock Status Simulation Table -->
+<div class="bg-[#0b1328] rounded-xl p-3 border border-white/5 space-y-2">
+<div class="text-[11px] font-semibold text-slate-300 flex justify-between border-b border-white/5 pb-1">
+<span>SKU Stock Metric</span>
+<span class="text-brand-blueLight">Dynamic Trigger</span>
 </div>
-</div>
-<!-- Interactive Category Filter Tabs -->
-<div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" id="gallery-filters">
-<button class="project-filter-btn px-4 py-2 rounded-xl bg-blue-600 text-white text-xs sm:text-sm font-medium shadow-[0_0_18px_rgba(59,130,246,0.35)] transition-all cursor-pointer flex items-center gap-1.5" data-filter="all" type="button">
-<span class="material-symbols-outlined text-sm">apps</span>
-<span>All Projects</span>
-</button>
-<button class="project-filter-btn px-4 py-2 rounded-xl bg-[#111b36] hover:bg-[#162347] text-brand-textSecondary hover:text-white border border-brand-border text-xs sm:text-sm font-medium transition-all cursor-pointer flex items-center gap-1.5" data-filter="dashboard" type="button">
-<span class="material-symbols-outlined text-sm">space_dashboard</span>
-<span>Excel Dashboard</span>
-</button>
-<button class="project-filter-btn px-4 py-2 rounded-xl bg-[#111b36] hover:bg-[#162347] text-brand-textSecondary hover:text-white border border-brand-border text-xs sm:text-sm font-medium transition-all cursor-pointer flex items-center gap-1.5" data-filter="cleaning" type="button">
-<span class="material-symbols-outlined text-sm">cleaning_services</span>
-<span>Data Cleaning</span>
-</button>
-<button class="project-filter-btn px-4 py-2 rounded-xl bg-[#111b36] hover:bg-[#162347] text-brand-textSecondary hover:text-white border border-brand-border text-xs sm:text-sm font-medium transition-all cursor-pointer flex items-center gap-1.5" data-filter="analysis" type="button">
-<span class="material-symbols-outlined text-sm">monitoring</span>
-<span>Data Analysis</span>
-</button>
-</div>
-<!-- Modern Project Cards Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
-<!-- Card 1: Sales Performance Dashboard -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="dashboard" data-formulas="INDEX/MATCH, Dynamic Arrays, SUMIFS, Pivot Timeline" data-fullimg="https://lh3.googleusercontent.com/aida-public/AB6AXuDUEsC9Oy7LKlRGKgntVkdPP1WooGrNBmSol2g-ZJyGi5wrZtMwoxKcjx5XeVM9_RIQ_Jo8-CZ7hPq8sE0IQXjjDhvd6TPBsV9b_w4lxG4wsv6NetbPylurrDLqmbTO7Hfj7xIwS9AMGv6Eosy7XJWkNBKvmPC3mn7I1TKmSnUJ1nirxG32Mvzi_K-HD6pmtM7vqkX4K_dO-_g8UUeeJEN5zNqTxNrTBG6jma2AfBGnnluF-zuBI97R" data-impact="+34.2% MoM Revenue Spike Visibility" data-problem="Tracking daily sales fluctuations, delivery lags, and end-of-month velocity curves" data-tag="Excel Dashboard" data-title="Daily Delivered Sales Performance Tracker">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 overflow-hidden cursor-pointer open-lightbox-trigger">
-<img alt="Sales Performance Daily Delivered Sales Trend Preview" class="w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUEsC9Oy7LKlRGKgntVkdPP1WooGrNBmSol2g-ZJyGi5wrZtMwoxKcjx5XeVM9_RIQ_Jo8-CZ7hPq8sE0IQXjjDhvd6TPBsV9b_w4lxG4wsv6NetbPylurrDLqmbTO7Hfj7xIwS9AMGv6Eosy7XJWkNBKvmPC3mn7I1TKmSnUJ1nirxG32Mvzi_K-HD6pmtM7vqkX4K_dO-_g8UUeeJEN5zNqTxNrTBG6jma2AfBGnnluF-zuBI97R">
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-blue-600/90 backdrop-blur-md text-white border border-blue-400/30 text-[11px] font-semibold flex items-center gap-1">
-<span class="material-symbols-outlined text-xs">space_dashboard</span> Excel Dashboard
-                </div>
-<div class="absolute top-3 right-3 px-2.5 py-0.5 rounded bg-[#080d1a]/90 backdrop-blur-md text-emerald-400 border border-emerald-500/30 text-[11px] font-mono">
-                  Live Model
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Sales Performance Dashboard
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  Interactive sales velocity tracker displaying daily delivered sales curves, month-end spikes, and run-rate forecasts with dynamic timeline controls.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Trend Analysis</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">SUMIFS</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Pivot Charts</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Unclear daily revenue run-rates &amp; manual month-end tracking</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Instant visibility into end-of-month volume surges</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-<!-- Card 2: Business Analytics Dashboard -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="analysis" data-formulas="SUMIFS, Horizontal Bar Pivot, Category Ranking" data-fullimg="https://lh3.googleusercontent.com/aida-public/AB6AXuA8LniaKSk3rjFarvB9JF7axXXK3jZ3sy3apQQudP3v_VxvBlMUxexekna2AOyrNW957Oe98SXpLyBh-QPfIWm77m3spbVIheG1LJJ0tC51lL8Xx-sfwcy-MhMGfxdL6asfQx6LMhzo5M7sx0QOPbzBNpCHVDw9rpHi0OtIphLGS5vQoow1BGXvFRt8ncXBzMSwewM8U4VFFYMcoFn_mMXD6B78fXPL7XkgJTA-B0rWj2rAoyZeqCdB" data-impact="Pinpointed Women's Kurtis as top ₹5.2L revenue engine" data-problem="Multi-category apparel product lines with blurred gross contribution margins" data-tag="Data Analysis" data-title="Delivered Sales by Merchandise Category">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 overflow-hidden cursor-pointer open-lightbox-trigger">
-<img alt="Delivered Sales by Category Bar Chart Preview" class="w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8LniaKSk3rjFarvB9JF7axXXK3jZ3sy3apQQudP3v_VxvBlMUxexekna2AOyrNW957Oe98SXpLyBh-QPfIWm77m3spbVIheG1LJJ0tC51lL8Xx-sfwcy-MhMGfxdL6asfQx6LMhzo5M7sx0QOPbzBNpCHVDw9rpHi0OtIphLGS5vQoow1BGXvFRt8ncXBzMSwewM8U4VFFYMcoFn_mMXD6B78fXPL7XkgJTA-B0rWj2rAoyZeqCdB">
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-blue-600/90 backdrop-blur-md text-white border border-blue-400/30 text-[11px] font-semibold flex items-center gap-1">
-<span class="material-symbols-outlined text-xs">monitoring</span> Data Analysis
-                </div>
-<div class="absolute top-3 right-3 px-2.5 py-0.5 rounded bg-[#080d1a]/90 backdrop-blur-md text-emerald-400 border border-emerald-500/30 text-[11px] font-mono">
-                  Live Model
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Business Analytics Dashboard
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  Revenue breakdown across apparel merchandise lines (Kurtis, Kurta Sets, Dresses) highlighting high-yield product categories and volume contribution.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Category Breakdown</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Horizontal Bar</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">SUMIFS</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Difficulty identifying leading vs underperforming merchandise</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Clear SKU replenishment prioritization &amp; inventory focus</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-<!-- Card 3: Regional Performance Analysis -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="analysis" data-formulas="Multi-level Pivot Tables, Conditional Formatting, XLOOKUP" data-fullimg="https://lh3.googleusercontent.com/aida-public/AB6AXuDxjgLlYvStLwjwmyUzHxhOXb2FTjAUrwBih2VCmVVWtBvnIW2AwJSTy0bkfmXMA6TsGXqovX5amem0rT9JLdiwHvlzyeUg7-rBg1kmLeVGCs8AbiVPfrwVsOyPoEuxOrlscvNbcafqmNnUiC9HxbOSjIqW2t5_ejjLpegG2RmQ4FdYdjcNIOiaZ1cvvBYPMHzbUmbKFXqF4iE2A8ICBDZn_WYcetG8kpwR16ZX07T69wYJblzIo8I9" data-impact="Mapped Delhi (133 orders) and UP (93 orders) as top delivery corridors" data-problem="Lack of state &amp; city granularity causing logistics bottlenecks" data-tag="Data Analysis" data-title="Top States &amp; Cities Order Distribution Model">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 overflow-hidden cursor-pointer open-lightbox-trigger">
-<img alt="Top States and Cities Order Breakdown Preview" class="w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxjgLlYvStLwjwmyUzHxhOXb2FTjAUrwBih2VCmVVWtBvnIW2AwJSTy0bkfmXMA6TsGXqovX5amem0rT9JLdiwHvlzyeUg7-rBg1kmLeVGCs8AbiVPfrwVsOyPoEuxOrlscvNbcafqmNnUiC9HxbOSjIqW2t5_ejjLpegG2RmQ4FdYdjcNIOiaZ1cvvBYPMHzbUmbKFXqF4iE2A8ICBDZn_WYcetG8kpwR16ZX07T69wYJblzIo8I9">
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-blue-600/90 backdrop-blur-md text-white border border-blue-400/30 text-[11px] font-semibold flex items-center gap-1">
-<span class="material-symbols-outlined text-xs">analytics</span> Data Analysis
-                </div>
-<div class="absolute top-3 right-3 px-2.5 py-0.5 rounded bg-[#080d1a]/90 backdrop-blur-md text-emerald-400 border border-emerald-500/30 text-[11px] font-mono">
-                  Live Model
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Regional Performance Analysis
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  Geographic order distribution synthesis tracking top delivering states (Delhi, UP, Maharashtra) and cities with delivered order volumes and totals.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Regional Metrics</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Pivot Summaries</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Order Rankings</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Scattered address strings preventing geographic clustering</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Enabled regional warehouse dispatch optimization</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-<!-- Card 4: Order Status & Return Tracking -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="dashboard" data-formulas="COUNTIFS, Data Validation, Automated RTO %" data-fullimg="https://lh3.googleusercontent.com/aida-public/AB6AXuBrzMBUqiJq57IH8N5ieo_bHd1YK_lZ-YIHaGvcdzsnhhGE3odbZFUgQCDGzqUpRBBtJTLxZGwdKuk4Nh9XCMqqIg8Q9uJge2clzB7CCQyPQxWGCiFd6TAPp7kS1l8vwi2BkmgUGxR9Qgb2_MPpx3SbSzIof_5OixYWYGVezjXEOPDCoEPk_QsDuoZ5rRy2E4B9dkIyCzfyKrJDyPD7GQkHDwIctt2U8S-m5SgTPabbPDrJlGEPQkaV" data-impact="Proved high fulfillment rate (525 delivered vs 25 returns / 4.5% RTO)" data-problem="Blindness on return-to-origin spikes and reverse logistics leakage" data-tag="Excel Dashboard" data-title="Fulfillment &amp; Returns Audit Model">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 overflow-hidden cursor-pointer open-lightbox-trigger">
-<img alt="Orders by Status Fulfillment Chart" class="w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrzMBUqiJq57IH8N5ieo_bHd1YK_lZ-YIHaGvcdzsnhhGE3odbZFUgQCDGzqUpRBBtJTLxZGwdKuk4Nh9XCMqqIg8Q9uJge2clzB7CCQyPQxWGCiFd6TAPp7kS1l8vwi2BkmgUGxR9Qgb2_MPpx3SbSzIof_5OixYWYGVezjXEOPDCoEPk_QsDuoZ5rRy2E4B9dkIyCzfyKrJDyPD7GQkHDwIctt2U8S-m5SgTPabbPDrJlGEPQkaV">
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-blue-600/90 backdrop-blur-md text-white border border-blue-400/30 text-[11px] font-semibold flex items-center gap-1">
-<span class="material-symbols-outlined text-xs">bar_chart</span> Excel Dashboard
-                </div>
-<div class="absolute top-3 right-3 px-2.5 py-0.5 rounded bg-[#080d1a]/90 backdrop-blur-md text-emerald-400 border border-emerald-500/30 text-[11px] font-mono">
-                  Live Model
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Fulfillment &amp; Returns Tracker
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  Logistical fulfillment auditing analyzing 525 delivered packages versus 25 customer returns to uncover reverse logistics friction points.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Status Auditing</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">COUNTIFS</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Return Rate %</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Unmonitored courier return rates depleting unit profit</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Pinpointed 25 RTOs to specific city postal zones</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-<!-- Card 5: Inventory Management Dashboard (Styled Simulated preview with enlarged lightbox view) -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="dashboard" data-formulas="VLOOKUP, Conditional Color Scale, Reorder Triggers, Safety Stock" data-fullimg="mock-inventory" data-impact="Maintained 98.4% fulfillment rate with zero critical stockouts" data-problem="Manual stock counting resulting in delayed purchase orders" data-tag="Excel Dashboard" data-title="SKU Inventory &amp; Stock Reorder Dashboard">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 p-4 flex flex-col justify-between cursor-pointer open-lightbox-trigger">
-<div class="flex items-center justify-between text-xs text-brand-textSecondary border-b border-brand-border pb-2">
-<span class="flex items-center gap-1.5 font-semibold text-white">
-<span class="material-symbols-outlined text-blue-400 text-base">inventory_2</span> SKU Stock Monitor
-                  </span>
-<span class="text-emerald-400 font-mono text-xs">98.4% In-Stock</span>
-</div>
-<div class="grid grid-cols-3 gap-2 my-auto">
-<div class="bg-[#111b36] p-2 rounded-lg border border-brand-border text-center">
-<span class="text-[10px] text-brand-textMuted block">Active SKUs</span>
+<div class="grid grid-cols-3 gap-2 text-center pt-1">
+<div class="bg-slate-900/60 p-2 rounded">
+<span class="text-[9px] text-slate-400 uppercase block">Active SKUs</span>
 <span class="text-sm font-bold text-white">142</span>
 </div>
-<div class="bg-[#111b36] p-2 rounded-lg border border-brand-border text-center">
-<span class="text-[10px] text-amber-400 block">Reorder Risk</span>
-<span class="text-sm font-bold text-amber-300">14</span>
+<div class="bg-slate-900/60 p-2 rounded">
+<span class="text-[9px] text-slate-400 uppercase block">Reorder Due</span>
+<span class="text-sm font-bold text-amber-400">14</span>
 </div>
-<div class="bg-[#111b36] p-2 rounded-lg border border-brand-border text-center">
-<span class="text-[10px] text-blue-400 block">Safety Stock</span>
-<span class="text-sm font-bold text-white">350</span>
-</div>
-</div>
-<div class="text-[11px] text-brand-textMuted flex justify-between items-center">
-<span>Dynamic Reorder Alerts (IF/VLOOKUP)</span>
-<span class="text-blue-400 font-medium">Auto-calc</span>
-</div>
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 right-3 px-2.5 py-1 rounded bg-[#080d1a]/90 backdrop-blur-md text-blue-300 border border-blue-500/30 text-[11px] font-semibold">
-                  Demo Showcase
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Inventory Management Dashboard
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  Dynamic warehouse stock monitoring model featuring automated reorder threshold triggers, lead-time variance buffers, and SKU turnover velocity.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Stock Levels</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Reorder Prompts</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">VLOOKUP</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Frequent stockout of popular apparel sizing</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Automated PO recommendations prevented stock lapses</span>
+<div class="bg-slate-900/60 p-2 rounded">
+<span class="text-[9px] text-slate-400 uppercase block">Safety Stock</span>
+<span class="text-sm font-bold text-emerald-400">95%</span>
 </div>
 </div>
+<div class="text-[10px] text-slate-400 text-center italic pt-1">
+              Formula: Reorder Alert = IF(M3&lt;=N3, "REORDER", "OK")
+            </div>
+</div>
+<div class="grid grid-cols-2 gap-2 text-[11px]">
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Problem</span>
+<span class="text-slate-300">Frequent stockouts and over-replenishment</span>
+</div>
+<div class="bg-black/30 p-2 rounded border border-white/5">
+<span class="text-slate-500 uppercase block text-[9px]">Impact</span>
+<span class="text-emerald-400 font-medium">Automated procurement notifications</span>
 </div>
 </div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-<!-- Card 6: Excel Data Cleaning Project -->
-<div class="project-card group bg-[#111b36] rounded-2xl border border-brand-border hover:border-blue-500/60 shadow-lg hover:shadow-[0_10px_30px_rgba(59,130,246,0.18)] transition-all duration-300 flex flex-col justify-between overflow-hidden" data-category="cleaning" data-formulas="TRIM, CLEAN, UPPER/PROPER, TEXTBEFORE, Duplicate Remover" data-fullimg="https://lh3.googleusercontent.com/aida-public/AB6AXuBfj8G3_mHOiKWp6bLc-3wA3Zb3C9qXVcgVWzwmo9YFRvTeei2mI4dqofHPOtxrHmqkxYt0ogVRs6mos8JA5mgGtO2eSz1hGHlWdD5MTqrauJLBFtRmPAuQX9jFG6RiDdFXs2uWh2IrtZMwv2gXZKLdZWJ-fcIzqyDMa1OWpkzXsJMz441HSnrGrviAZT4SGfVS8SwhHe-XkYA1HOm8ZZe-PCi-C_09KLdl1XsWr1LwK2cRqis_JZ6a" data-impact="Sanitized 1,000+ dirty rows with 100% data audit compliance" data-problem="Malformed customer orders, trailing whitespace, non-standard state names" data-tag="Data Cleaning" data-title="Raw E-Commerce Orders Sanitization &amp; Structuring">
-<div>
-<!-- Thumbnail with zoom & overlay button -->
-<div class="relative h-52 w-full bg-[#080d1a] border-b border-brand-border/80 overflow-hidden cursor-pointer open-lightbox-trigger">
-<img alt="Excel Data Cleaning Raw Data Table Preview" class="w-full h-full object-contain p-2.5 transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfj8G3_mHOiKWp6bLc-3wA3Zb3C9qXVcgVWzwmo9YFRvTeei2mI4dqofHPOtxrHmqkxYt0ogVRs6mos8JA5mgGtO2eSz1hGHlWdD5MTqrauJLBFtRmPAuQX9jFG6RiDdFXs2uWh2IrtZMwv2gXZKLdZWJ-fcIzqyDMa1OWpkzXsJMz441HSnrGrviAZT4SGfVS8SwhHe-XkYA1HOm8ZZe-PCi-C_09KLdl1XsWr1LwK2cRqis_JZ6a">
-<div class="absolute inset-0 bg-gradient-to-t from-[#080d1a]/90 via-[#080d1a]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-<button class="px-3.5 py-1.5 rounded-lg bg-blue-600/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1.5 shadow-lg border border-blue-400/40 hover:bg-blue-500 transition-colors pointer-events-none" type="button">
-<span class="material-symbols-outlined text-sm">zoom_in</span>
-<span>Preview Full Model</span>
-</button>
-</div>
-<div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-blue-600/90 backdrop-blur-md text-white border border-blue-400/30 text-[11px] font-semibold flex items-center gap-1">
-<span class="material-symbols-outlined text-xs">cleaning_services</span> Data Cleaning
-                </div>
-<div class="absolute top-3 right-3 px-2.5 py-0.5 rounded bg-[#080d1a]/90 backdrop-blur-md text-emerald-400 border border-emerald-500/30 text-[11px] font-mono">
-                  Live Model
-                </div>
-</div>
-<!-- Card Body -->
-<div class="p-6">
-<h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
-                  Excel Data Cleaning &amp; Sanitization
-                </h3>
-<p class="text-xs text-brand-textSecondary mb-4 leading-relaxed">
-                  End-to-end dataset transformation: cleaning messy e-commerce order logs, standardizing SKU keys, handling currency characters, and indexing cities.
-                </p>
-<!-- Key Formula Pills -->
-<div class="flex flex-wrap gap-1.5 mb-5">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">TRIM / CLEAN</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Duplicate Removal</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] border border-brand-border text-blue-300 text-[11px] font-medium">Structured Tables</span>
-</div>
-<div class="p-3 rounded-xl bg-[#080d1a]/70 border border-brand-border text-[11px] space-y-1.5 mb-2">
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-blue-300 font-semibold shrink-0">Problem:</strong>
-<span class="line-clamp-1">Inconsistent case strings &amp; corrupt CSV pricing symbols</span>
-</div>
-<div class="flex items-start gap-1.5 text-brand-textMuted">
-<strong class="text-emerald-400 font-semibold shrink-0">Impact:</strong>
-<span class="text-emerald-300/90 font-medium">Structured schema ready for automated pivot reporting</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Card Actions -->
-<div class="px-6 pb-6 pt-0 flex items-center gap-2.5">
-<button class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs flex items-center justify-center gap-1.5 transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] open-lightbox-trigger cursor-pointer" type="button">
-<span class="material-symbols-outlined text-sm">fullscreen</span>
-<span>Enlarge Preview</span>
-</button>
-<a class="py-2.5 px-3 rounded-xl bg-[#080d1a] hover:bg-[#162347] text-blue-300 hover:text-white border border-brand-border hover:border-blue-500/50 font-medium text-xs flex items-center justify-center gap-1 transition-all" href="#contact">
-<span>Inquire</span>
-<span class="material-symbols-outlined text-xs">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
+<a class="block w-full text-center py-2 px-3 rounded-lg bg-brand-blue hover:bg-brand-accent text-white text-xs font-semibold" href="#contact">
+            Inquire About Inventory Systems
+          </a>
+</article>
 </div>
 </section>
-<!-- LIGHTBOX MODAL DIALOG -->
-<div class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md hidden transition-opacity duration-300" id="lightbox-modal">
-<div class="relative w-full max-w-5xl bg-[#111b36] border border-blue-500/40 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh] animate-in fade-in zoom-in-95 duration-200">
-<!-- Modal Header -->
-<div class="p-4 sm:p-5 border-b border-brand-border flex items-center justify-between bg-[#080d1a]/80">
-<div class="flex items-center gap-3">
-<div class="w-9 h-9 rounded-lg bg-blue-600/20 border border-blue-500/30 flex items-center justify-center text-blue-400">
-<span class="material-symbols-outlined text-xl">table_chart</span>
-</div>
-<div>
-<h4 class="text-base sm:text-lg font-bold text-white leading-tight" id="modal-title">Project Preview</h4>
-<div class="flex items-center gap-2 mt-0.5">
-<span class="px-2 py-0.5 rounded bg-blue-900/60 text-blue-300 text-[11px] font-medium border border-blue-500/30" id="modal-tag">Excel Dashboard</span>
-<span class="text-xs text-brand-textMuted">• High Definition Model View</span>
-</div>
-</div>
-</div>
-<button aria-label="Close Preview" class="w-9 h-9 rounded-lg bg-[#111b36] hover:bg-blue-600 text-brand-textSecondary hover:text-white border border-brand-border flex items-center justify-center transition-colors cursor-pointer" id="close-lightbox-btn" type="button">
-<span class="material-symbols-outlined text-xl">close</span>
-</button>
-</div>
-<!-- Modal Media Body -->
-<div class="p-3 sm:p-6 bg-[#080d1a] overflow-auto flex items-center justify-center min-h-[300px] max-h-[60vh]">
-<img alt="High resolution spreadsheet screenshot" class="max-w-full max-h-[56vh] object-contain rounded-lg border border-brand-border shadow-inner" id="modal-image" src="">
-<!-- Fallback simulated container for card 5 (inventory mock) -->
-<div class="w-full max-w-2xl bg-[#111b36] border border-brand-border rounded-xl p-6 hidden shadow-xl" id="modal-mock-inventory">
-<div class="flex items-center justify-between pb-3 border-b border-brand-border mb-4">
-<span class="text-base font-bold text-white flex items-center gap-2">
-<span class="material-symbols-outlined text-blue-400">inventory_2</span> Warehouse Inventory &amp; Stock Reorder System
-      </span>
-<span class="px-2.5 py-1 rounded bg-emerald-950 text-emerald-300 text-xs font-mono border border-emerald-500/30">Status: Healthy (98.4%)</span>
-</div>
-<div class="grid grid-cols-4 gap-3 mb-6">
-<div class="bg-[#080d1a] p-3 rounded-lg border border-brand-border">
-<span class="text-xs text-brand-textMuted block">Active SKUs</span>
-<span class="text-xl font-bold text-white">142</span>
-</div>
-<div class="bg-[#080d1a] p-3 rounded-lg border border-brand-border">
-<span class="text-xs text-brand-textMuted block">Units on Hand</span>
-<span class="text-xl font-bold text-blue-300">4,280</span>
-</div>
-<div class="bg-[#080d1a] p-3 rounded-lg border border-brand-border">
-<span class="text-xs text-brand-textMuted block">Reorder Risk</span>
-<span class="text-xl font-bold text-amber-400">14 Items</span>
-</div>
-<div class="bg-[#080d1a] p-3 rounded-lg border border-brand-border">
-<span class="text-xs text-brand-textMuted block">Safety Threshold</span>
-<span class="text-xl font-bold text-emerald-400">350 Units</span>
-</div>
-</div>
-<p class="text-xs text-brand-textSecondary leading-relaxed bg-[#080d1a]/60 p-3 rounded-lg border border-brand-border/60">
-      Built with nested IF logic, XLOOKUP supplier lead time matrices, and conditional alert formatting triggers to dynamically calculate safety stock and prompt reorder purchase orders before fulfillment disruptions occur.
-    </p>
-</div>
-</div>
-<!-- Modal Footer Details -->
-<div class="p-4 sm:p-5 border-t border-brand-border bg-[#111b36] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-<div class="space-y-1 text-xs text-brand-textSecondary max-w-xl">
-<div class="flex items-center gap-2">
-<span class="font-semibold text-white">Core Formulas:</span>
-<span class="text-blue-300 font-mono" id="modal-formulas">XLOOKUP, SUMIFS</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="font-semibold text-white">Business Impact:</span>
-<span class="text-emerald-400" id="modal-impact">100% accuracy</span>
-</div>
-</div>
-<div class="flex items-center gap-2.5 w-full sm:w-auto">
-<a class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs transition-all shadow-[0_0_15px_rgba(59,130,246,0.35)] flex items-center justify-center gap-2" href="#contact" id="modal-contact-link">
-<span>Request Similar Dashboard</span>
-<span class="material-symbols-outlined text-sm">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-<script>
-  (function() {
-    // Project Category Filtering
-    const filterButtons = document.querySelectorAll('.project-filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', function() {
-        const filter = this.getAttribute('data-filter');
-
-        // Update active button state
-        filterButtons.forEach(b => {
-          b.classList.remove('bg-blue-600', 'text-white', 'shadow-[0_0_18px_rgba(59,130,246,0.35)]');
-          b.classList.add('bg-[#111b36]', 'text-brand-textSecondary', 'border', 'border-brand-border');
-        });
-        this.classList.remove('bg-[#111b36]', 'text-brand-textSecondary', 'border', 'border-brand-border');
-        this.classList.add('bg-blue-600', 'text-white', 'shadow-[0_0_18px_rgba(59,130,246,0.35)]');
-
-        // Filter cards
-        projectCards.forEach(card => {
-          const category = card.getAttribute('data-category');
-          if (filter === 'all' || category === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
-
-    // Lightbox Functionality
-    const modal = document.getElementById('lightbox-modal');
-    const closeBtn = document.getElementById('close-lightbox-btn');
-    const modalTitle = document.getElementById('modal-title');
-    const modalTag = document.getElementById('modal-tag');
-    const modalImg = document.getElementById('modal-image');
-    const modalMock = document.getElementById('modal-mock-inventory');
-    const modalFormulas = document.getElementById('modal-formulas');
-    const modalImpact = document.getElementById('modal-impact');
-    const modalContactLink = document.getElementById('modal-contact-link');
-
-    function openModal(card) {
-      const title = card.getAttribute('data-title');
-      const tag = card.getAttribute('data-tag');
-      const fullimg = card.getAttribute('data-fullimg');
-      const formulas = card.getAttribute('data-formulas');
-      const impact = card.getAttribute('data-impact');
-
-      modalTitle.textContent = title;
-      modalTag.textContent = tag;
-      modalFormulas.textContent = formulas || 'Advanced Excel Modeling';
-      modalImpact.textContent = impact || 'Operational efficiency';
-
-      if (fullimg === 'mock-inventory') {
-        modalImg.classList.add('hidden');
-        modalMock.classList.remove('hidden');
-      } else {
-        modalMock.classList.add('hidden');
-        modalImg.classList.remove('hidden');
-        modalImg.src = fullimg;
-      }
-
-      modal.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-      modal.classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-
-    // Attach click events to card lightbox triggers
-    projectCards.forEach(card => {
-      const triggers = card.querySelectorAll('.open-lightbox-trigger');
-      triggers.forEach(trigger => {
-        trigger.addEventListener('click', function(e) {
-          e.stopPropagation();
-          openModal(card);
-        });
-      });
-    });
-
-    if (closeBtn) {
-      closeBtn.addEventListener('click', closeModal);
-    }
-
-    if (modalContactLink) {
-      modalContactLink.addEventListener('click', closeModal);
-    }
-
-    // Dismiss on backdrop click
-    if (modal) {
-      modal.addEventListener('click', function(e) {
-        if (e.target === modal) {
-          closeModal();
-        }
-      });
-    }
-
-    // Dismiss on Escape key
-    window.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
-        closeModal();
-      }
-    });
-  })();
-</script>
-<!-- SKILLS SECTION -->
-<section class="py-20 border-b border-brand-border relative" id="skills">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-14">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/30 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-3">
+<!-- END: ProjectsSection -->
+<!-- BEGIN: SkillsSection -->
+<section class="space-y-4 pt-4" data-purpose="technical-skills" id="skills">
+<div class="text-center space-y-1.5">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-brand-blueLight text-[11px] font-semibold uppercase tracking-wider">
 <span class="material-symbols-outlined text-sm">psychology</span>
 <span>Technical Toolkit</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            Skills &amp; Technical Capabilities
-          </h2>
-<p class="text-base text-brand-textSecondary leading-relaxed">
-            Practical proficiency and methodical spreadsheet techniques applied across client data hygiene, automated reporting pipelines, and interactive dashboards.
-          </p>
+<h2 class="text-2xl font-bold text-white tracking-tight">Skills &amp; Technical Capabilities</h2>
+<p class="text-xs text-slate-400 max-w-xs mx-auto">
+          Practical proficiency and methodical spreadsheet techniques applied across client data hygiene and reporting pipelines.
+        </p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Skills 2-Column Mobile Grid -->
+<div class="grid grid-cols-2 gap-2.5 pt-2">
 <!-- Skill 1 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">table_rows</span>
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-brand-blue text-xl">grid_view</span>
+<span class="text-[9px] bg-brand-blue/20 text-brand-blueLight px-1.5 py-0.5 rounded font-semibold uppercase">Core</span>
 </div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Core Strength</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Microsoft Excel</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Workbook architecture, table relationships, structured references, and reusable spreadsheet templates.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Workbook Structure</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Data Models</span>
-</div>
+<h3 class="text-xs font-bold text-white">Microsoft Excel</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Worksheet architecture, table relationships, structured references.
+          </p>
 </div>
 <!-- Skill 2 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">filter_alt</span>
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-sky-400 text-xl">filter_alt</span>
+<span class="text-[9px] bg-sky-500/20 text-sky-300 px-1.5 py-0.5 rounded font-semibold uppercase">Hygiene</span>
 </div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Active Specialty</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Data Cleaning</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Systematic deduplication, formatting standardization, null checks, and error auditing protocols.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Data Hygiene</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Deduplication</span>
-</div>
-</div>
-<!-- Skill 3 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">calculate</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Core Strength</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Excel Formulas</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">XLOOKUP, INDEX/MATCH, SUMIFS, dynamic nested logic, date math, and complex conditional statements.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">XLOOKUP / INDEX</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Conditional Math</span>
-</div>
-</div>
-<!-- Skill 4 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">grid_view</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Key Capability</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Pivot Tables</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Multi-dimensional grouping, calculated fields, item aggregation, timeline filters, and slicer integration.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Calculated Fields</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Dynamic Slicers</span>
-</div>
-</div>
-<!-- Skill 5 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">insights</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Analytical Focus</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Data Analysis</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Cohort segmentation, variance evaluation, MoM velocity trends, and business performance metrics.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Variance Modeling</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Trend Analysis</span>
-</div>
-</div>
-<!-- Skill 6 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">dashboard</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Active Specialty</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Dashboard Creation</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Executive dashboards, interactive KPI cards, clean layout grids, and frictionless navigation buttons.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Interactive Dashboards</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">KPI Cards</span>
-</div>
-</div>
-<!-- Skill 7 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">leaderboard</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Visual Design</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Charts &amp; Visualization</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Dynamic combo charts, benchmark lines, conditional format alerts, and clear visual hierarchy.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Visual Hierarchy</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Combo Charts</span>
-</div>
-</div>
-<!-- Skill 8 -->
-<div class="bg-[#111b36] p-6 rounded-2xl border border-brand-border hover:border-blue-500/40 transition-all flex flex-col justify-between group shadow-sm">
-<div class="mb-5">
-<div class="flex items-center justify-between mb-4">
-<div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-<span class="material-symbols-outlined text-2xl">description</span>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-blue-950/80 text-blue-300 text-[11px] font-semibold border border-blue-500/30">Key Capability</span>
-</div>
-<h3 class="text-base font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Business Reporting</h3>
-<p class="text-xs text-brand-textSecondary leading-relaxed">Automated revenue statements, monthly recurring decks, inventory threshold logs, and audit trails.</p>
-</div>
-<div class="flex flex-wrap gap-1.5 pt-3 border-t border-brand-border/60">
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Automated Reports</span>
-<span class="px-2 py-0.5 rounded bg-[#080d1a] text-blue-300 text-[11px]">Executive Summaries</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- ABOUT ME SECTION -->
-<section class="py-20 border-b border-brand-border relative" id="about">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<!-- Photo Column -->
-<div class="lg:col-span-5 relative flex justify-center">
-<div class="relative w-full max-w-sm sm:max-w-md">
-<div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-b from-blue-500/30 via-blue-600/10 to-transparent blur-xl"></div>
-<div class="relative rounded-2xl overflow-hidden bg-[#111b36] p-2 border border-brand-border shadow-2xl">
-<img alt="Moinuddin Khan - Professional Excel Analyst &amp; Freelancer" class="w-full h-[430px] object-cover rounded-xl shadow-inner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7">
-<div class="absolute bottom-5 left-5 right-5 bg-[#080d1a]/95 backdrop-blur-md p-4 rounded-xl border border-brand-border flex items-center gap-3.5 shadow-xl">
-<div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-2xl">verified</span>
-</div>
-<div>
-<h4 class="text-sm font-bold text-white">Moinuddin Khan</h4>
-<p class="text-xs text-brand-textSecondary">Excel Data Analyst &amp; Freelancer</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Story & Domain Focus Pills (Honest, No Fake % Bars) -->
-<div class="lg:col-span-7 flex flex-col items-start text-left">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/30 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-3">
-<span class="material-symbols-outlined text-sm">person</span>
-<span>About Me</span>
-</div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-5">
-              Methodical Excel Analysis &amp; Honest Freelance Support
-            </h2>
-<p class="text-base text-brand-textSecondary mb-4 leading-relaxed font-normal">
-              Hello! I am Moinuddin Khan, an intermediate-level Excel Data Analyst and Freelancer dedicated to transforming messy, unstructured spreadsheets into reliable, crystal-clear business tools.
-            </p>
-<p class="text-sm text-brand-textSecondary mb-8 leading-relaxed font-normal">
-              My philosophy centers on methodical data hygiene: validating raw entries, verifying formula integrity, and designing intuitive dashboard layouts that anyone on your team can operate without friction. Whether you are dealing with broken VLOOKUPs, duplicated e-commerce orders, or need a clean monthly revenue reporting template, I provide dedicated, communicative freelance assistance.
-            </p>
-<!-- Domain Focus Pills (Transparent, realistic competencies) -->
-<div class="w-full mb-8">
-<p class="text-xs text-white font-semibold uppercase tracking-wider mb-3 flex items-center gap-2">
-<span class="material-symbols-outlined text-blue-400 text-sm">stars</span> Core Competencies &amp; Focus Domains
-              </p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-[#111b36] border border-brand-border flex items-start gap-2.5">
-<span class="material-symbols-outlined text-blue-400 text-base mt-0.5 shrink-0">check_circle</span>
-<div>
-<h5 class="text-xs font-semibold text-white">Data Sanitization &amp; Hygiene</h5>
-<p class="text-[11px] text-brand-textSecondary">Duplicate removal, text parsing, date normalization, error detection</p>
-</div>
-</div>
-<div class="p-3 rounded-xl bg-[#111b36] border border-brand-border flex items-start gap-2.5">
-<span class="material-symbols-outlined text-blue-400 text-base mt-0.5 shrink-0">check_circle</span>
-<div>
-<h5 class="text-xs font-semibold text-white">Advanced Formulas &amp; Functions</h5>
-<p class="text-[11px] text-brand-textSecondary">XLOOKUP, INDEX/MATCH, nested IF/IFS, multi-condition SUMIFS</p>
-</div>
-</div>
-<div class="p-3 rounded-xl bg-[#111b36] border border-brand-border flex items-start gap-2.5">
-<span class="material-symbols-outlined text-blue-400 text-base mt-0.5 shrink-0">check_circle</span>
-<div>
-<h5 class="text-xs font-semibold text-white">Interactive Slicers &amp; Dashboards</h5>
-<p class="text-[11px] text-brand-textSecondary">Single-screen overview dashboards, KPI scorecards, linked pivot charts</p>
-</div>
-</div>
-<div class="p-3 rounded-xl bg-[#111b36] border border-brand-border flex items-start gap-2.5">
-<span class="material-symbols-outlined text-blue-400 text-base mt-0.5 shrink-0">check_circle</span>
-<div>
-<h5 class="text-xs font-semibold text-white">E-Commerce &amp; Sales Reporting</h5>
-<p class="text-[11px] text-brand-textSecondary">Order delivery status analysis, SKU level summaries, return rate tracking</p>
-</div>
-</div>
-</div>
-</div>
-<!-- Freelance Values -->
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 w-full pt-4 border-t border-brand-border/60">
-<div class="flex items-center gap-2.5 text-xs text-brand-textSecondary">
-<span class="material-symbols-outlined text-emerald-400 text-lg">check_box</span>
-<span>100% Manual Accuracy</span>
-</div>
-<div class="flex items-center gap-2.5 text-xs text-brand-textSecondary">
-<span class="material-symbols-outlined text-emerald-400 text-lg">schedule</span>
-<span>Strict Deadline Delivery</span>
-</div>
-<div class="flex items-center gap-2.5 text-xs text-brand-textSecondary">
-<span class="material-symbols-outlined text-emerald-400 text-lg">forum</span>
-<span>Clear Direct Communication</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- PROFESSIONAL CONTACT & INQUIRY SECTION -->
-<section class="py-20 relative" id="contact">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-14">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111b36] border border-blue-500/30 text-blue-300 text-xs font-semibold tracking-wide uppercase mb-3">
-<span class="material-symbols-outlined text-sm">send</span>
-<span>Let's Work Together</span>
-</div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            Start a Project or Request a Quote
-          </h2>
-<p class="text-base text-brand-textSecondary leading-relaxed">
-            Have a messy dataset to clean, an urgent report to automate, or a custom Excel dashboard to build? Send an inquiry and let's discuss your requirements.
+<h3 class="text-xs font-bold text-white">Data Cleaning</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Deduplication, formatting standardization, null checks.
           </p>
 </div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-<!-- Left Column: Contact Cards & Availability -->
-<div class="lg:col-span-5 flex flex-col justify-between space-y-6">
-<div class="bg-[#111b36] rounded-2xl border border-brand-border p-6 shadow-sm">
-<h3 class="text-lg font-bold text-white mb-2">Freelance Availability</h3>
-<p class="text-xs text-brand-textSecondary mb-6 leading-relaxed">
-                Currently open for ad-hoc spreadsheet troubleshooting, ongoing contract data tasks, and complete custom dashboard design sprints.
-              </p>
-<div class="space-y-4">
-<div class="flex items-start gap-3.5">
-<div class="w-9 h-9 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-lg">public</span>
+<!-- Skill 3 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-indigo-400 text-xl">functions</span>
+<span class="text-[9px] bg-indigo-500/20 text-indigo-300 px-1.5 py-0.5 rounded font-semibold uppercase">Advanced</span>
+</div>
+<h3 class="text-xs font-bold text-white">Excel Formulas</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            XLOOKUP, INDEX/MATCH, SUMIFS, nested logic, conditional checks.
+          </p>
+</div>
+<!-- Skill 4 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-cyan-400 text-xl">pivot_table_chart</span>
+<span class="text-[9px] bg-cyan-500/20 text-cyan-300 px-1.5 py-0.5 rounded font-semibold uppercase">Summary</span>
+</div>
+<h3 class="text-xs font-bold text-white">Pivot Tables</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Multi-dimensional grouping, item aggregations, timeline filters.
+          </p>
+</div>
+<!-- Skill 5 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-emerald-400 text-xl">insights</span>
+<span class="text-[9px] bg-emerald-500/20 text-emerald-300 px-1.5 py-0.5 rounded font-semibold uppercase">Insights</span>
+</div>
+<h3 class="text-xs font-bold text-white">Data Analysis</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Cohort segmentation, variance evaluation, run-rate trends.
+          </p>
+</div>
+<!-- Skill 6 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-amber-400 text-xl">view_quilt</span>
+<span class="text-[9px] bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded font-semibold uppercase">UI/UX</span>
+</div>
+<h3 class="text-xs font-bold text-white">Dashboard Design</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Executive layout, interactive KPI cards, clean layout grids.
+          </p>
+</div>
+<!-- Skill 7 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-rose-400 text-xl">bar_chart</span>
+<span class="text-[9px] bg-rose-500/20 text-rose-300 px-1.5 py-0.5 rounded font-semibold uppercase">Visuals</span>
+</div>
+<h3 class="text-xs font-bold text-white">Charts &amp; Visuals</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Dynamic combo charts, benchmark lines, conditional bars.
+          </p>
+</div>
+<!-- Skill 8 -->
+<div class="glass-card p-3 rounded-xl space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-violet-400 text-xl">description</span>
+<span class="text-[9px] bg-violet-500/20 text-violet-300 px-1.5 py-0.5 rounded font-semibold uppercase">Reports</span>
+</div>
+<h3 class="text-xs font-bold text-white">Business Reporting</h3>
+<p class="text-[10px] text-slate-400 leading-normal">
+            Automated recurring statements, inventory summaries, P&amp;L.
+          </p>
+</div>
+</div>
+</section>
+<!-- END: SkillsSection -->
+<!-- BEGIN: AboutSection -->
+<section class="space-y-4 pt-4" data-purpose="about-me" id="about">
+<div class="glass-card rounded-2xl p-5 border border-brand-border space-y-4 relative overflow-hidden">
+<!-- Profile Banner -->
+<div class="flex items-center gap-3.5 pb-4 border-b border-white/5">
+<div class="relative shrink-0">
+<img alt="Moinuddin Khan" class="w-16 h-16 rounded-xl object-cover ring-2 ring-brand-blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7"/>
+<span class="absolute -top-1.5 -right-1.5 bg-emerald-500 text-brand-dark rounded-full p-0.5">
+<span class="material-symbols-outlined text-xs font-black">check</span>
+</span>
 </div>
 <div>
-<span class="text-xs font-semibold text-white block">Global Remote Availability</span>
-<span class="text-xs text-brand-textSecondary">Working with international clients across US, UK, EU, UAE, &amp; Asia</span>
+<span class="text-[10px] font-semibold text-brand-blueLight uppercase tracking-wider">About Freelancer</span>
+<h3 class="text-base font-bold text-white">Moinuddin Khan</h3>
+<p class="text-xs text-slate-400">Excel Data Analyst &amp; Problem Solver</p>
 </div>
 </div>
-<div class="flex items-start gap-3.5">
-<div class="w-9 h-9 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-lg">timer</span>
+<div class="space-y-2">
+<h4 class="text-sm font-bold text-white">
+            Methodical Excel Analysis &amp; Honest Freelance Support
+          </h4>
+<p class="text-xs text-slate-300 leading-relaxed">
+            Hello! I am Moinuddin Khan, an intermediate-level Excel Data Analyst and Freelancer dedicated to transforming messy, unstructured spreadsheets into reliable, crystal-clear business tools.
+          </p>
+<p class="text-xs text-slate-400 leading-relaxed">
+            My philosophy centers on methodical data hygiene: validating raw entries, verifying formula integrity, and designing intuitive dashboard layouts that anyone on your team can operate without friction.
+          </p>
 </div>
+<!-- Core Competencies Checklist -->
+<div class="space-y-2 pt-1">
+<span class="text-[11px] font-semibold text-slate-300 uppercase tracking-wide block">Core Competencies &amp; Focus Domains</span>
+<div class="space-y-1.5 text-xs text-slate-300">
+<div class="flex items-start gap-2 bg-[#091124] p-2 rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-emerald-400 text-sm mt-0.5">check_circle</span>
 <div>
-<span class="text-xs font-semibold text-white block">Fast Response Guarantee</span>
-<span class="text-xs text-brand-textSecondary">Initial replies provided within 24 hours on all project inquiries</span>
+<strong class="text-white block font-medium">Data Sanitization &amp; Hygiene</strong>
+<span class="text-[11px] text-slate-400">Duplicate removal, text parsing, data normalization, and validation.</span>
 </div>
 </div>
-<div class="flex items-start gap-3.5">
-<div class="w-9 h-9 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-lg">lock</span>
-</div>
+<div class="flex items-start gap-2 bg-[#091124] p-2 rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-emerald-400 text-sm mt-0.5">check_circle</span>
 <div>
-<span class="text-xs font-semibold text-white block">Confidentiality Assured</span>
-<span class="text-xs text-brand-textSecondary">Client financial, operational, and customer records kept strictly private</span>
+<strong class="text-white block font-medium">Advanced Formulas &amp; Functions</strong>
+<span class="text-[11px] text-slate-400">XLOOKUP, INDEX/MATCH, nested IF/IFS, multi-condition SUMIFS.</span>
 </div>
 </div>
-</div>
-</div>
-<!-- Profile Summary Card -->
-<div class="bg-[#111b36] rounded-2xl border border-brand-border p-6 flex items-center gap-4">
-<img alt="Moinuddin Khan portrait" class="w-14 h-14 rounded-full object-cover border-2 border-blue-500 shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7">
+<div class="flex items-start gap-2 bg-[#091124] p-2 rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-emerald-400 text-sm mt-0.5">check_circle</span>
 <div>
-<h4 class="text-sm font-bold text-white">Direct Engagement</h4>
-<p class="text-xs text-brand-textSecondary">You work directly with Moinuddin Khan — no outsourced junior layers or miscommunication.</p>
+<strong class="text-white block font-medium">Interactive Slicers &amp; Dashboards</strong>
+<span class="text-[11px] text-slate-400">Single-screen overview dashboards, KPI scorecards, linked pivot charts.</span>
 </div>
 </div>
-</div>
-<!-- Right Column: Clean Project Inquiry Form -->
-<div class="lg:col-span-7">
-<div class="bg-[#111b36] rounded-2xl border border-brand-border p-6 sm:p-8 shadow-xl">
-<h3 class="text-xl font-bold text-white mb-2">Project Inquiry Form</h3>
-<p class="text-xs text-brand-textSecondary mb-6">Fill in the outline of your spreadsheet challenge below:</p>
-<!-- Form submission success state banner -->
-<div class="hidden mb-6 p-4 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-200" id="contact-success-banner">
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-emerald-400 text-xl shrink-0 mt-0.5">check_circle</span>
+<div class="flex items-start gap-2 bg-[#091124] p-2 rounded-lg border border-white/5">
+<span class="material-symbols-outlined text-emerald-400 text-sm mt-0.5">check_circle</span>
 <div>
-<h5 class="text-sm font-semibold text-emerald-300">Message Sent Successfully!</h5>
-<p class="text-xs text-emerald-200/90 mt-1">Thank you for reaching out. Moinuddin Khan has received your inquiry and will review your spreadsheet requirements within 24 hours.</p>
+<strong class="text-white block font-medium">E-Commerce &amp; Sales Reporting</strong>
+<span class="text-[11px] text-slate-400">Order delivery/return audits, SKU level inventories, estimate tracking.</span>
 </div>
 </div>
 </div>
-<form action="https://formsubmit.co/arifkhan4224khan@gmail.com" class="space-y-4" id="portfolio-contact-form" method="POST">
-<input name="_subject" type="hidden" value="New Portfolio Project Inquiry">
-<input name="_captcha" type="hidden" value="true">
-<input name="_template" type="hidden" value="table">
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div>
-<label class="block text-xs font-semibold text-white mb-1.5" for="name">Your Name or Business</label>
-<input class="w-full bg-[#080d1a] border border-brand-border focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-xl px-4 py-2.5 text-sm text-white placeholder-brand-textMuted outline-none transition-colors" id="name" name="name" placeholder="e.g. John Doe / Acme Corp" required="" type="text">
 </div>
-<div>
-<label class="block text-xs font-semibold text-white mb-1.5" for="email">Email Address</label>
-<input class="w-full bg-[#080d1a] border border-brand-border focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-xl px-4 py-2.5 text-sm text-white placeholder-brand-textMuted outline-none transition-colors" id="email" name="email" placeholder="name@company.com" required="" type="email">
+<!-- Trust Badges -->
+<div class="grid grid-cols-2 gap-2 pt-2 text-[10px] text-slate-400 font-medium">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-emerald-400 text-sm">verified</span>
+<span>100% Work Confidentiality</span>
 </div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div>
-<label class="block text-xs font-semibold text-white mb-1.5" for="service-type">Service Required</label>
-<select class="w-full bg-[#080d1a] border border-brand-border focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-xl px-4 py-2.5 text-sm text-white outline-none transition-colors" id="service-type" name="service">
-<option value="dashboard">Interactive Excel Dashboard</option>
-<option value="cleaning">Data Cleaning &amp; Formatting</option>
-<option value="formulas">Formula Repair &amp; Functions</option>
-<option value="reports">Sales &amp; Business Reports</option>
-<option value="analysis">Data Analysis &amp; Pivot Tables</option>
-<option value="other">Other / Custom Spreadsheets</option>
-</select>
-</div>
-<div>
-<label class="block text-xs font-semibold text-white mb-1.5" for="budget">Estimated Scope or Timeline</label>
-<select class="w-full bg-[#080d1a] border border-brand-border focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-xl px-4 py-2.5 text-sm text-white outline-none transition-colors" id="budget" name="timeline">
-<option value="urgent">Urgent (&lt; 48 hours)</option>
-<option value="standard">Standard (3–5 days)</option>
-<option value="flexible">Flexible / Ongoing Tasks</option>
-<option value="quote">Need consultation first</option>
-</select>
-</div>
-</div>
-<div>
-<label class="block text-xs font-semibold text-white mb-1.5" for="details">Project Details &amp; Spreadsheet Needs</label>
-<textarea class="w-full bg-[#080d1a] border border-brand-border focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-xl px-4 py-2.5 text-sm text-white placeholder-brand-textMuted outline-none transition-colors resize-none" id="details" name="details" placeholder="Describe your data type, current issues (e.g. duplicated rows, formula errors), and desired dashboard or report outcome..." required="" rows="4"></textarea>
-</div>
-<div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-<button class="w-full sm:w-auto px-7 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-[0_0_20px_rgba(59,130,246,0.35)] flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed" id="submit-btn" type="submit">
-<span>Send Project Inquiry</span>
-<span class="material-symbols-outlined text-base">send</span>
-</button>
-<p class="text-[11px] text-brand-textMuted flex items-center gap-1.5 text-center sm:text-left">
-<span class="material-symbols-outlined text-emerald-400 text-sm">verified_user</span>
-<span>100% spam-free. Fast response.</span>
-</p>
-</div><div class="pt-3 border-t border-brand-border/60 flex flex-col sm:flex-row items-center justify-between gap-3"><a class="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-sm transition-all shadow-[0_0_20px_rgba(37,211,102,0.35)] flex items-center justify-center gap-2.5 cursor-pointer" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" rel="noopener noreferrer" target="_blank"><svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.062-1.11-.072-.258-.083-.591-.197-1.018-.382-1.815-.785-3.003-2.617-3.094-2.738-.09-.12-0.741-.987-.741-1.884 0-.897.47-1.338.637-1.519.167-.181.365-.226.486-.226.12 0 .241.002.348.006.113.005.263-.043.411.314.152.366.52 1.267.565 1.358.045.091.076.197.015.318-.06.12-.09.197-.18.303-.09.106-.19.237-.272.318-.09.091-.184.19-.079.371.106.182.471.777 1.01 1.258.694.619 1.28.811 1.462.902.181.09.288.075.394-.045.105-.12.455-.53.576-.711.121-.182.241-.151.405-.091.164.061 1.042.491 1.22.581.18.09.3.136.345.212.045.076.045.437-.099.842zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.982-1.306A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.167c-1.63 0-3.14-.492-4.409-1.335l-.316-.21-2.96.776.79-2.883-.231-.368A8.13 8.13 0 013.833 12c0-4.503 3.664-8.167 8.167-8.167 4.503 0 8.167 3.664 8.167 8.167 0 4.503-3.664 8.167-8.167 8.167z"></path></svg><span>Chat on WhatsApp (+91 8076907398)</span></a><span class="text-xs text-brand-textSecondary text-center sm:text-right">Instant replies • Available for custom Excel tasks</span></div>
-</form>
-<script>
-  (function() {
-    const form = document.getElementById('portfolio-contact-form');
-    const successBanner = document.getElementById('contact-success-banner');
-    const submitBtn = document.getElementById('submit-btn');
-
-    if (form) {
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const originalBtnHtml = submitBtn.innerHTML;
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = '<span>Sending...</span><span class="material-symbols-outlined text-base animate-spin">refresh</span>';
-
-        const formData = new FormData(form);
-
-        fetch('https://formsubmit.co/ajax/arifkhan4224khan@gmail.com', {
-          method: 'POST',
-          headers: {
-            'Accept': 'application/json'
-          },
-          body: formData
-        })
-        .then(function(response) {
-          if (response.ok) {
-            return response.json();
-          }
-          throw new Error('Network response was not ok');
-        })
-        .then(function(data) {
-          form.reset();
-          if (successBanner) {
-            successBanner.classList.remove('hidden');
-            successBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          }
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalBtnHtml;
-        })
-        .catch(function(error) {
-          // Fallback to standard POST submission if fetch encounters CORS or network limitation
-          form.submit();
-        });
-      });
-    }
-  })();
-</script>
-</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-brand-blueLight text-sm">schedule</span>
+<span>On-time Regular Delivery</span>
 </div>
 </div>
 </div>
 </section>
-</main>
-<!-- FOOTER -->
-<footer class="w-full bg-[#050811] border-t border-brand-border py-12">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex flex-col md:flex-row items-center justify-between gap-6">
-<!-- Brand Info -->
-<div class="flex items-center gap-3">
-<div class="w-8 h-8 rounded-lg bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400">
-<span class="material-symbols-outlined text-lg">table_chart</span>
+<!-- END: AboutSection -->
+<!-- BEGIN: ContactSection -->
+<section class="space-y-4 pt-4" data-purpose="contact-and-inquiry" id="contact">
+<div class="text-center space-y-1.5">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-brand-blueLight text-[11px] font-semibold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">handshake</span>
+<span>Let's Work Together</span>
+</div>
+<h2 class="text-2xl font-bold text-white tracking-tight">Start a Project or Request a Quote</h2>
+<p class="text-xs text-slate-400 leading-relaxed max-w-xs mx-auto">
+          Have a messy dataset to clean, an urgent repair in a formula, or a custom Excel dashboard to build? Send an inquiry and let's discuss your requirements.
+        </p>
+</div>
+<!-- Inquiry Form Card -->
+<div class="glass-card rounded-2xl p-5 border border-brand-border space-y-4">
+<form action="mailto:moijuddin1988khan@gmail.com" class="space-y-3.5" data-purpose="project-inquiry-form" enctype="text/plain" method="GET">
+<div>
+<label class="block text-xs font-semibold text-slate-300 mb-1" for="contact-name">Your Name or Business</label>
+<input class="w-full bg-[#0a1124] border border-white/10 rounded-xl px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue" id="contact-name" name="subject" placeholder="e.g. John Doe / Acma Corp" required="" type="text"/>
 </div>
 <div>
-<span class="text-sm font-bold text-white block">Moinuddin Khan</span>
-<span class="text-[11px] text-brand-textSecondary">Excel Data Analyst &amp; Freelance Specialist</span>
+<label class="block text-xs font-semibold text-slate-300 mb-1" for="contact-email">Direct Email Address</label>
+<input class="w-full bg-[#0a1124] border border-white/10 rounded-xl px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue" id="contact-email" name="body" placeholder="name@company.com" required="" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-300 mb-1" for="service-required">Service Required</label>
+<select class="w-full bg-[#0a1124] border border-white/10 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue" id="service-required">
+<option value="Interactive Excel Dashboard">Interactive Excel Dashboard</option>
+<option value="Excel Data Cleaning &amp; Hygiene">Excel Data Cleaning &amp; Hygiene</option>
+<option value="Formula Debugging &amp; Repair">Formula Debugging &amp; Repair</option>
+<option value="Sales &amp; Inventory Automation">Sales &amp; Inventory Automation</option>
+<option value="Other Custom Requirement">Other Custom Requirement</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-300 mb-1" for="project-details">Project Details &amp; Spreadsheet Needs</label>
+<textarea class="w-full bg-[#0a1124] border border-white/10 rounded-xl px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue resize-none" id="project-details" placeholder="Describe your data type, current issues (e.g. duplicated rows, formula errors), and desired dashboard or report outcome..." required="" rows="3"></textarea>
+</div>
+<button class="w-full py-3 bg-brand-blue hover:bg-brand-accent text-white rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-glow-blue transition-all active:scale-[0.98]" type="submit">
+<span>Send Project Inquiry</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</form>
+<div class="pt-2 text-center">
+<span class="text-[11px] text-slate-500 block mb-2">Or connect immediately via WhatsApp for faster response</span>
+<a class="w-full py-3 bg-brand-whatsapp hover:bg-brand-whatsappHover text-white rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-glow-green transition-all active:scale-[0.98]" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20have%20an%20urgent%20Excel%20project%20and%20need%20assistance" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-base">chat</span>
+<span>Chat on WhatsApp (+91 8076907398)</span>
+</a>
+</div>
+<!-- Direct Email Note -->
+<div class="pt-2 border-t border-white/5 text-center text-xs text-slate-400">
+<span>Direct Email: </span>
+<a class="text-brand-blueLight hover:underline font-mono" href="mailto:moijuddin1988khan@gmail.com">
+            moijuddin1988khan@gmail.com
+          </a>
 </div>
 </div>
-<!-- Section Anchors -->
-<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-brand-textSecondary">
-<a class="hover:text-white transition-colors" href="#home">Home</a>
-<a class="hover:text-white transition-colors" href="#services">Services</a>
-<a class="hover:text-white transition-colors" href="#projects">Projects</a>
-<a class="hover:text-white transition-colors" href="#skills">Skills</a>
-<a class="hover:text-white transition-colors" href="#about">About</a>
-<a class="hover:text-white transition-colors" href="#contact">Contact</a>
-</nav>
-<!-- Copyright -->
-<div class="text-xs text-brand-textMuted text-center md:text-right">
-          © 2025 Moinuddin Khan. All rights reserved.
-        </div>
+</section>
+<!-- END: ContactSection -->
+<!-- BEGIN: FooterSection -->
+<footer class="pt-6 pb-4 border-t border-white/5 text-center space-y-3" data-purpose="mobile-footer">
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-brand-blue text-sm">table_chart</span>
+<span class="text-xs font-bold text-white">Moinuddin Khan</span>
 </div>
-</div>
+<p class="text-[11px] text-slate-500">
+        Professional Excel Data Analyst &amp; Freelance Specialist
+      </p>
+<div class="text-[10px] text-slate-600">
+        © 2024 Moinuddin Khan. All rights reserved.
+      </div>
 </footer>
-<div class="fixed bottom-6 right-6 z-50 flex items-center group"><div class="mr-3 hidden sm:flex items-center px-3 py-1.5 rounded-xl bg-[#080d1a]/95 border border-brand-border text-white text-xs font-semibold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-[#25D366] mr-2 animate-pulse"></span><span>Chat on WhatsApp</span></div><a aria-label="Chat on WhatsApp with Moinuddin Khan" class="relative w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-[0_0_25px_rgba(37,211,102,0.45)] hover:scale-110 active:scale-95 transition-all duration-300 ring-2 ring-white/20" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20discuss%20an%20Excel%20project" rel="noopener noreferrer" target="_blank"><svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.062-1.11-.072-.258-.083-.591-.197-1.018-.382-1.815-.785-3.003-2.617-3.094-2.738-.09-.12-0.741-.987-.741-1.884 0-.897.47-1.338.637-1.519.167-.181.365-.226.486-.226.12 0 .241.002.348.006.113.005.263-.043.411.314.152.366.52 1.267.565 1.358.045.091.076.197.015.318-.06.12-.09.197-.18.303-.09.106-.19.237-.272.318-.09.091-.184.19-.079.371.106.182.471.777 1.01 1.258.694.619 1.28.811 1.462.902.181.09.288.075.394-.045.105-.12.455-.53.576-.711.121-.182.241-.151.405-.091.164.061 1.042.491 1.22.581.18.09.3.136.345.212.045.076.045.437-.099.842zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.982-1.306A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.167c-1.63 0-3.14-.492-4.409-1.335l-.316-.21-2.96.776.79-2.883-.231-.368A8.13 8.13 0 013.833 12c0-4.503 3.664-8.167 8.167-8.167 4.503 0 8.167 3.664 8.167 8.167 0 4.503-3.664 8.167-8.167 8.167z"></path></svg><span class="absolute top-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-400 ring-2 ring-[#080d1a]"></span></a></div>
-
-
-
+<!-- END: FooterSection -->
+</main>
+<!-- BEGIN: StickyBottomBar -->
+<!-- Persistent Mobile Bottom Quick Action Bar for Instant WhatsApp Reach -->
+<aside class="fixed bottom-0 left-0 right-0 z-50 p-2.5 bg-[#080d1a]/95 backdrop-blur-md border-t border-white/10" data-purpose="persistent-bottom-bar">
+<div class="max-w-md mx-auto flex items-center justify-between gap-2.5">
+<!-- Quick Status -->
+<div class="flex items-center gap-2 pl-1">
+<div class="relative">
+<img alt="Moinuddin Khan Avatar" class="w-8 h-8 rounded-full object-cover border border-emerald-400" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCK8VwxLxhon7ftpoXsOtVOdKgvpZfomYOEfp2NRoiThseUgtFif8xz5rrmyzjxrgs1GrOVUotHXU9TRvIooo5UMKE09I4l1uSbhXt7ejQWAuMaCKw7hfEBUYWqO1zjwVOXDT94davvAYZ4k9UlWRDL-Y1V9z3dnH353b7gojviWOwc3uxpwRfWWUPwSqqlG1eAri0qbI0GuqzeaThiqtXdBUIaJwZx0xdLMkeTEwaSHtXA1P3Tln7"/>
+<span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-emerald-500 border border-brand-dark rounded-full"></span>
+</div>
+<div class="leading-tight">
+<span class="text-[10px] text-slate-400 block">Available Now</span>
+<span class="text-xs font-bold text-white">Moinuddin</span>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex items-center gap-2">
+<a class="flex items-center gap-1.5 bg-brand-whatsapp hover:bg-brand-whatsappHover text-white px-3 py-2 rounded-xl text-xs font-bold shadow-glow-green transition-transform active:scale-95" href="https://wa.me/918076907398?text=Hi%20Moinuddin,%20I%20would%20like%20to%20hire%20you%20for%20an%20Excel%20project" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>WhatsApp</span>
+</a>
+<a class="flex items-center gap-1 bg-brand-blue hover:bg-brand-accent text-white px-3.5 py-2 rounded-xl text-xs font-bold shadow-glow-blue transition-transform active:scale-95" href="#contact">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Hire</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- END: StickyBottomBar -->
+<!-- Small Smooth Interactions Handler -->
+<script data-purpose="interactions">
+    document.addEventListener('DOMContentLoaded', () => {
+      // Smooth close on link clicks or quick anchor transitions
+      const navLinks = document.querySelectorAll('a[href^="#"]');
+      navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          const targetId = link.getAttribute('href');
+          if (targetId && targetId !== '#') {
+            const targetEl = document.querySelector(targetId);
+            if (targetEl) {
+              e.preventDefault();
+              targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        });
+      });
+    });
+  </script>
 </body></html>
